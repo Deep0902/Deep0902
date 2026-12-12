@@ -1,5 +1,5 @@
 # 💫 About Me: 
-🔭 I'm a Senior Frontend Developer @ LTIMindtree
+🔭 I'm a Senior Software Developer @ LTM
 
 💼 Check out my [Portfolio](https://deeps-resume.vercel.app/about)
 
