@@ -1,7 +1,7 @@
 # 💫 About Me: 
 🔭 I'm a Senior Software Developer @ LTM
 
-💼 Check out my [Portfolio](https://deeps-resume.vercel.app/about)
+💼 Check out my [Portfolio]([https://deeps-resume.vercel.app/about](https://deeprakesh.vercel.app/))
 
 🌱 I'm currently learning NestJS ReactJS, Angular with Software Design and Development alongside UX/UI Designing, Figma, Motion Graphics!
 
